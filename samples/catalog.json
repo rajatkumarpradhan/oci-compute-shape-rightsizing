@@ -1,0 +1,53 @@
+{
+  "note": "Illustrative price basis for the advisor. The per-OCPU and per-GB rates are made up for the sample run and are not a quoted OCI price list; replace them with the rates from your own tenancy before using the numbers in a decision.",
+  "shapes": [
+    {
+      "name": "VM.Standard.E5.Flex",
+      "family": "E5",
+      "flexible": true,
+      "min_ocpus": 1,
+      "max_ocpus": 64,
+      "ocpu_step": 1,
+      "min_memory_gb": 1,
+      "max_memory_gb": 1024,
+      "price_per_ocpu_hour": 0.0304,
+      "price_per_gb_hour": 0.00191
+    },
+    {
+      "name": "VM.Standard.E4.Flex",
+      "family": "E4",
+      "flexible": true,
+      "min_ocpus": 1,
+      "max_ocpus": 64,
+      "ocpu_step": 1,
+      "min_memory_gb": 1,
+      "max_memory_gb": 1024,
+      "price_per_ocpu_hour": 0.0254,
+      "price_per_gb_hour": 0.00152
+    },
+    {
+      "name": "VM.Standard.A1.Flex",
+      "family": "A1",
+      "flexible": true,
+      "min_ocpus": 1,
+      "max_ocpus": 80,
+      "ocpu_step": 1,
+      "min_memory_gb": 1,
+      "max_memory_gb": 512,
+      "price_per_ocpu_hour": 0.0100,
+      "price_per_gb_hour": 0.00150
+    },
+    {
+      "name": "VM.Standard2.4",
+      "family": "Standard2",
+      "flexible": false,
+      "min_ocpus": 4,
+      "max_ocpus": 4,
+      "ocpu_step": 4,
+      "min_memory_gb": 64,
+      "max_memory_gb": 64,
+      "price_per_ocpu_hour": 0.0304,
+      "price_per_gb_hour": 0.00191
+    }
+  ]
+}

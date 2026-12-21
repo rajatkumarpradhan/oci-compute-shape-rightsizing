@@ -1,7 +1,7 @@
 .PHONY: test report fmt tf-init tf-test check
 
 test:
-	python3 -m unittest discover -s tests -v
+	python3 -m unittest discover -s tests -t . -v
 
 report:
 	python3 -m shapefit.cli samples/metrics.json --catalog samples/catalog.json

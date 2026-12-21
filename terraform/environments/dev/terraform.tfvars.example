@@ -1,0 +1,10 @@
+tenancy_ocid        = "ocid1.tenancy.oc1..example"
+region              = "ap-mumbai-1"
+compartment_id      = "ocid1.compartment.oc1..example"
+availability_domain = "kIdk:AP-MUMBAI-1-AD-1"
+image_id            = "ocid1.image.oc1.ap-mumbai-1.example"
+subnet_id           = "ocid1.subnet.oc1.ap-mumbai-1.example"
+display_name        = "web-01"
+shape               = "VM.Standard.E5.Flex"
+ocpus               = 3
+memory_in_gbs       = 43
